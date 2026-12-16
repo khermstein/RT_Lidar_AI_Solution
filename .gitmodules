@@ -13,3 +13,7 @@
 [submodule "dependencies/dlpack"]
 	path = dependencies/dlpack
 	url = https://github.com/dmlc/dlpack
+[submodule "CUDA-PointPillars"]
+	path = CUDA-PointPillars
+	url = https://github.com/khermstein/CUDA-PointPillars-RT.git
+	branch = main
